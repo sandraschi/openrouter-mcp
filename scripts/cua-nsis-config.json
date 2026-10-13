@@ -1,0 +1,14 @@
+{
+    "product_name": "Openrouter MCP",
+    "install_dir": "%LOCALAPPDATA%\\Openrouter MCP",
+    "operator_exe": "openrouter-mcp-native.exe",
+    "backend_process_names": ["openrouter-mcp-native", "openrouter-mcp-backend"],
+    "backend_port": 10700,
+    "health_path": "/api/v1/health",
+    "diagnostics_path": "/api/v1/diagnostics",
+    "feature_smoke_path": "/api/v1/system/info",
+    "window_title_re": "Openrouter MCP",
+    "nsis_glob": "native/target/release/bundle/nsis/Openrouter MCP_*_x64-setup.exe",
+    "bridge_ok_text": "REST bridge reachable",
+    "uninstall_registry_filter": "*Openrouter MCP*"
+}
