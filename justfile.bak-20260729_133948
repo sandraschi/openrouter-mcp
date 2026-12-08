@@ -1,8 +1,0 @@
-set windows-shell := ["powershell.exe", "-NoProfile", "-Command"]
-import 'scripts/just/fleet.just'
-default:
-    @Write-Host "OpenRouter MCP"
-test:
-    uv run pytest tests -q
-lint:
-    uv run ruff check src tests
